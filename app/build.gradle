@@ -1,0 +1,44 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.biolab.microscopequest'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.biolab.microscopequest.paired'
+        minSdk 34
+        targetSdk 34
+        versionCode 12
+        versionName '1.2-local-diagnostics-20261110'
+        ndk { abiFilters 'arm64-v8a' }
+    }
+
+    flavorDimensions 'purpose'
+    productFlavors {
+        capture {
+            dimension 'purpose'
+            applicationId 'com.biolab.microscopequest.capture'
+        }
+        workflow {
+            dimension 'purpose'
+            applicationId 'com.biolab.microscopequest.workflow'
+        }
+        experiment {
+            dimension 'purpose'
+            applicationId 'com.biolab.microscopequest.mobilenetv3'
+            versionCode 23
+            versionName '2.1-synchronous-diagnostics-20261122'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.31.1'
+}

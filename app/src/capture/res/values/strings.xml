@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">生物实验室 动作采集</string>
+    <string name="app_mode">capture</string>
+</resources>

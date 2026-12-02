@@ -1,0 +1,4 @@
+<resources>
+    <dimen name="quest_panel_width">520dp</dimen>
+    <dimen name="quest_panel_height">500dp</dimen>
+</resources>
